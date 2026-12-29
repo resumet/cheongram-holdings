@@ -6,7 +6,7 @@
 var NOTIFY_TO = 'narasysj@gmail.com'; // 알림을 받을 이메일
 var SHEET_NAME = '상담신청';
 var KEEP_DAYS = 365;                  // 보관 기간(일). 홈페이지 안내 문구와 같게 유지하세요.
-var HEADERS = ['접수일시', '이름', '연락처', '매장명', '관심 서비스', '문의 내용', '개인정보 동의', '상태', '메모'];
+var HEADERS = ['접수일시', '이름', '연락처', '숙소명', '숙소 유형', '문의 내용', '개인정보 동의', '상태', '메모'];
 
 /** 처음 한 번 실행합니다. 시트를 만들고, 매일 새벽 기간이 지난 기록을 지우도록 예약합니다. */
 function setup() {
@@ -49,7 +49,7 @@ function doPost(e) {
   // 메일 발송에 실패해도 신청은 시트에 남아 있습니다.
   try {
     MailApp.sendEmail(NOTIFY_TO, '[청람홀딩스] 상담 신청: ' + (shop || name),
-      ['이름: ' + name, '연락처: ' + phone, '매장명: ' + (shop || '-'), '관심 서비스: ' + (service || '-'), '', message || '(문의 내용 없음)', '', '전체 신청 보기: ' + sheet.getParent().getUrl()].join('\n'));
+      ['이름: ' + name, '연락처: ' + phone, '숙소명: ' + (shop || '-'), '숙소 유형: ' + (service || '-'), '', message || '(문의 내용 없음)', '', '전체 신청 보기: ' + sheet.getParent().getUrl()].join('\n'));
   } catch (err) {
     console.error(err);
   }
