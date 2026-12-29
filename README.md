@@ -11,7 +11,7 @@
 | `apps-script/Code.gs` | 상담 신청을 구글 시트에 저장하고 이메일로 알리는 코드 |
 | `img/` | 사진 (AI로 만든 예시 이미지이며 실제 고객 매장이 아닙니다) |
 | `og.jpg` | 카카오톡 등에 링크를 보낼 때 뜨는 이미지 |
-| `fonts/` | Pretendard, Noto Sans SC (SIL Open Font License 1.1, `fonts/OFL.txt`) |
+| `fonts/` | 페이퍼로지(제목), 프리텐다드(본문), Noto Sans SC (SIL Open Font License 1.1, `fonts/OFL.txt`) |
 
 ## 상담 신청 연결
 

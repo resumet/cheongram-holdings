@@ -92,6 +92,12 @@ h1{font-size:13.500vw}
 footer{grid-template-columns:1fr;gap:28px;padding-block:60px}
 address{padding:0}}
 
+/* 제목은 페이퍼로지, 나머지는 프리텐다드 */
+h1,h2,.name,.band{font-family:Paperlogy,"Pretendard Variable","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+h1{letter-spacing:-.045em;line-height:1.16}
+h2{letter-spacing:-.04em;line-height:1.26}
+header .name{font-weight:800;letter-spacing:-.03em}
+.band{letter-spacing:-.01em}
 /* 상담하기 */
 .consult{display:grid;grid-template-columns:1fr 1fr}
 .consult .field{background:var(--blue);color:#d9e2fa;place-items:start;align-content:center;padding:clamp(72px,8vw,120px) clamp(20px,6vw,104px)}
