@@ -2,187 +2,376 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>주식회사 청람홀딩스 | 숙소 전문 샤오홍슈 인플루언서 마케팅</title>
-<meta name="description" content="샤오홍슈에서 활동하는 중국인 인플루언서를 호텔, 모텔, 호스텔로 보내는 마케팅 회사입니다.">
-<meta name="theme-color" content="#ffffff">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>호텔 샤오홍슈 마케팅 | 청람홀딩스</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="주식회사 청람홀딩스">
-<meta property="og:description" content="샤오홍슈에서 활동하는 중국인 인플루언서를 호텔, 모텔, 호스텔로 보내는 마케팅 회사입니다.">
-<meta property="og:image" content="https://resumet.github.io/cheongram-holdings/og.jpg">
+<meta property="og:title" content="청람홀딩스 | 숙소를 위한 샤오홍슈 인플루언서 마케팅">
+<meta property="og:description" content="샤오홍슈 인플루언서가 우리 숙소에 묵고 중국어 후기를 남깁니다.">
+<meta property="og:image" content="https://resumet.github.io/cheongram-holdings/images/hero.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/Paperlogy-8ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="styles.css">
+<meta name="description" content="호텔·호스텔·모텔 운영사를 위한 샤오홍슈 마케팅. 중국 인플루언서가 직접 묵고 중국어 후기를 남깁니다. 섭외부터 검수, 결과 보고까지 청람홀딩스가 맡습니다.">
+<link rel="preload" as="image" href="images/hero.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preload" as="font" type="font/woff" href="https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.1/Cafe24Danjunghae.woff" crossorigin>
+<style>
+@font-face{font-family:"Cafe24 Danjunghae";src:url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.1/Cafe24Danjunghae.woff") format("woff");font-weight:400;font-display:swap;unicode-range:U+0-B6,U+B8-10FFFF}
+:root{color-scheme:light;--ink:#171614;--sub:#6a665f;--pale:#f6f5f3;--line:#e2dfda;--sun:#ffc15a;--r:14px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:32px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.65 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,.state,.base b,.logo,.run{font-family:"Cafe24 Danjunghae","Pretendard Variable",Pretendard,sans-serif;font-weight:400!important;letter-spacing:-.02em!important}
+h1,h2{text-wrap:balance}
+h2{font-size:clamp(32px,4vw,54px);line-height:1.24}
+h3{font-weight:550;font-size:21px;line-height:1.4;letter-spacing:-.03em}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}button{font:inherit;letter-spacing:inherit;color:inherit}
+:focus-visible{outline:3px solid #2f7de1;outline-offset:3px}
+.band{padding:clamp(84px,10vw,160px) max(4vw,20px)}
+.in{max-width:1320px;margin:auto}
+.sub{color:var(--sub)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border:0;border-radius:10px;background:var(--sun);color:#1d1603;font-weight:600;font-size:16px;cursor:pointer;transition:background .2s}
+.btn:hover{background:#ffd07e}.btn.w{background:#fff;color:var(--ink)}.btn.w:hover{background:#eee9e1}
+.btn svg{width:16px;height:16px}
+.glass{background:#24201c73;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid #ffffff47;border-radius:var(--r);color:#fff}
+.tbd{display:none;background:#fff3b8;color:#4d3b00;border:1px dashed #a87e00;border-radius:6px;padding:2px 10px;font-size:14px;letter-spacing:0;width:fit-content}
+.show .tbd{display:block}.tbdonly{display:none}.show .tbdonly{display:block}
+
+/* 첫 화면 */
+.hero{position:relative;height:max(680px,100svh);max-height:1000px;color:#fff;overflow:hidden;display:flex;flex-direction:column;padding:0 max(4vw,20px);isolation:isolate}
+.hero>img{position:absolute;inset:0;z-index:-2;object-position:62% 60%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#1a193aa8,#24214466 42%,#0000 62%,#120d0999)}
+header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:88px;flex:none}
+.logo{display:inline-flex;align-items:center;gap:10px;font-weight:650;font-size:22px;letter-spacing:-.05em}
+.logo svg{width:46px;height:30px;flex:none}
+nav{display:flex;gap:40px;font-weight:500;font-size:16px}nav a{padding:10px 0}nav a:hover{color:var(--sun)}
+header .btn{justify-self:end;min-height:46px;padding:8px 20px}
+h1{font-size:clamp(40px,6.3vw,96px);line-height:1.14;text-align:center;margin-top:clamp(20px,5.5vh,64px)}
+.foot{margin-top:auto;padding-bottom:32px;display:flex;justify-content:space-between;align-items:end;gap:24px}
+.post{display:flex;gap:16px;padding:12px;width:342px}
+.post img{width:92px;height:104px;border-radius:8px;flex:none}
+.post div{display:flex;flex-direction:column;padding:3px 6px 2px 0;line-height:1.45;font-size:15px}
+.post b{font-weight:550;font-size:16px}.post small{margin-top:auto;font-size:13px;color:#f1ebe3}
+.pitch{width:min(390px,100%)}.pitch p{margin-bottom:18px;font-size:17px;line-height:1.6;text-shadow:0 1px 12px #0009}
+
+/* 지역 */
+.run{background:#1c1815;color:#a79d92;overflow:hidden;white-space:nowrap;padding:22px 0;font-size:clamp(32px,4vw,52px);line-height:1.3;letter-spacing:-.04em;display:flex}
+.run span{flex:none;animation:go 46s linear infinite}.run i{font-style:normal;margin-right:1.1em}
+@keyframes go{to{transform:translateX(-100%)}}
+
+/* 고민 */
+.state{font-size:clamp(28px,3.4vw,46px);line-height:1.42;letter-spacing:-.045em;font-weight:500;max-width:22em}
+.state span{color:#87817a}
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(270px,26vw,350px);gap:18px;margin-top:clamp(44px,6vw,84px)}
+.bento>*{border-radius:var(--r);overflow:hidden}
+.c3{grid-column:span 3}.c4{grid-column:span 4}.c5{grid-column:span 5}
+.card{background:var(--pale);padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.card h3{font-size:clamp(22px,2vw,27px);line-height:1.36}.card p{color:var(--sub);max-width:25em}
+.ico{width:44px;height:44px;border-radius:9px;background:var(--sun);display:grid;place-items:center}
+.ico svg{width:22px;height:22px;fill:none;stroke:#1d1603;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+/* 유형 */
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px 60px;margin-bottom:clamp(36px,4vw,60px)}
+.head p{max-width:25em}
+.types{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.types figure{position:relative;aspect-ratio:3/4;border-radius:var(--r);overflow:hidden}
+.types img,.bento img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}.types li:hover img,.bento figure:hover img{transform:scale(1.035)}
+.types figcaption{position:absolute;inset:auto 14px 14px;padding:13px 18px;text-align:center;font-weight:500;font-size:16px;border-radius:99px;background:#1c1815c9;border:0}
+.types h3{font-size:25px;margin:20px 0 4px}
+
+/* 서비스 */
+.warm{background:var(--pale)}
+.svc{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,6vw,96px);align-items:center;margin-top:clamp(44px,5vw,76px)}
+.stage{position:relative;height:clamp(480px,48vw,640px);border-radius:var(--r);overflow:hidden}
+.stage>img{position:absolute;inset:0;opacity:0;transition:opacity .6s}.stage>img.on{opacity:1}
+.stage::after{content:"";position:absolute;inset:0;background:#17110c3d}
+.stage .glass{position:absolute;z-index:1;left:16px;bottom:16px;width:min(400px,calc(100% - 32px));padding:24px}
+.glass h3{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}
+.glass h3 small{font-size:13px;font-weight:500;background:#fff;color:var(--ink);border-radius:99px;padding:3px 11px;letter-spacing:0;white-space:nowrap}
+.glass li{border-top:1px solid #ffffff3d;padding:12px 0;font-size:16px;line-height:1.5}.glass li:last-child{padding-bottom:0}
+.pick li{border-left:2px solid #d5d0c8;transition:border-color .3s}.pick li.on{border-color:var(--ink)}
+.pick button{display:block;width:100%;text-align:left;background:none;border:0;padding:14px 0 14px 26px;font-size:clamp(20px,1.8vw,25px);font-weight:500;letter-spacing:-.035em;color:#726c64;cursor:pointer;min-height:52px}
+.pick button:hover,.pick .on button{color:var(--ink)}
+.pick p{display:none;padding:0 0 20px 26px;color:var(--sub);max-width:25em}.pick .on p{display:block}
+
+/* 강점 */
+.base{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(48px,6vw,88px)}
+.base li{border-top:3px solid var(--sun);padding-top:22px}.base b{display:block;font-weight:500;font-size:clamp(36px,4.2vw,60px);line-height:1.15;letter-spacing:-.055em;margin-bottom:18px}.base p{max-width:23em;margin-top:4px}
+
+/* 인플루언서 */
+.who{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.who figure{position:relative;aspect-ratio:3/4.7;border-radius:var(--r);overflow:hidden;color:#fff}
+.who figure::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(#0000,#130e0ae0)}
+.who figcaption{position:absolute;z-index:1;inset:auto 18px 18px}.who p{font-size:15px;line-height:1.5;color:#eee7df;margin-top:4px}
+.who img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}.who li:hover img{transform:scale(1.035)}
+.note{font-size:14px;margin-top:16px}
+.warm .card{background:#fff}
+
+/* 플랫폼 */
+.plat{display:grid;gap:clamp(32px,4vw,56px)}.plat>div:first-child{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 clamp(32px,6vw,96px)}.plat h2{grid-row:span 2}.plat .sub{margin:0 0 22px!important}
+.ticks li{border-top:1px solid var(--line);padding:15px 0;color:var(--sub)}.ticks b{display:inline-block;width:6em;color:var(--ink);font-weight:550}
+.screen{position:relative;border-radius:var(--r);overflow:hidden;padding:clamp(28px,5vw,72px) clamp(14px,3vw,44px)}
+.screen>img{position:absolute;inset:0}
+.win{position:relative;max-width:1201px;margin:auto;border-radius:12px;overflow:hidden;box-shadow:0 24px 60px #2a1f144d}.win img{display:block;width:100%;height:auto}
+.wh{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.wh span{font-size:13px;color:var(--sub);letter-spacing:0}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:13px 4px;border-top:1px solid var(--line);white-space:nowrap}th{font-weight:450;font-size:13px;color:var(--sub);border:0;padding-block:6px}
+td i{font-style:normal;font-size:13px;font-weight:550;border-radius:99px;padding:4px 10px;background:#eeebe6}td .s1{background:#1c1815;color:#fff}td .s2{background:var(--sun)}
+
+/* 진행 */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:clamp(44px,5vw,76px)}
+.steps li{border-top:1px solid var(--ink);padding-top:20px}
+.steps h3{font-size:clamp(23px,2vw,29px);font-weight:500;margin-bottom:clamp(28px,4vw,64px)}
+.steps b{font-weight:550;display:block;margin-bottom:4px}.steps p{line-height:1.55;font-size:16px}
+
+/* 가격 */
+.price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.size{display:flex;flex-direction:column}.size .ask{margin-top:auto;padding-top:22px;border-top:1px solid var(--line);line-height:1.6}
+.size{border-radius:var(--r);padding:clamp(24px,3vw,44px)}
+.quote{background:#1c1815;color:#fff;border-radius:var(--r);padding:clamp(24px,3vw,44px);display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.quote ul{margin-top:20px}.quote li{border-top:1px solid #ffffff33;padding:13px 0;font-size:18px}.quote p{border-top:1px solid #ffffff33;padding-top:15px;color:#d5ccc2;font-size:16px}
+.size{background:var(--pale)}.size dl{margin-top:20px}.size dl>div{display:grid;grid-template-columns:5em 6.5em minmax(0,1fr);gap:12px;align-items:baseline;border-top:1px solid var(--line);padding:18px 0}.size dd{font-size:21px;font-weight:550;letter-spacing:-.035em}.size p,.size dt{color:var(--sub);font-size:16px}
+.grow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(44px,5vw,72px)}.grow li{border-top:1px solid var(--ink);padding-top:18px}.grow p{margin-top:6px;max-width:24em}
+
+/* 보고 */
+.report{position:relative;color:#fff;background:#120d0b;isolation:isolate}
+.report>img{position:absolute;inset:0;z-index:-1}
+.report .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(40px,7vw,110px);align-items:center}
+.report p{color:#e6dfd8;margin-top:24px;max-width:29em}.report .small{font-size:14px;color:#c9c0b7}
+.report .glass{padding:clamp(22px,2.4vw,34px);background:#2a211bb0}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-bottom:22px;border-bottom:1px solid #ffffff3d}
+.nums dt{font-size:14px;color:#ddd4cb}.nums dd{font-size:clamp(25px,2.9vw,42px);letter-spacing:-.05em;line-height:1.25}
+.cmp{margin-top:20px}.cmp h3{font-size:16px;margin-bottom:8px}
+.bar{display:grid;grid-template-columns:56px minmax(0,1fr) 46px;gap:10px;align-items:center;font-size:14px;margin-bottom:8px}
+.bar i{display:block;height:10px;border-radius:9px;background:#ffffff73}.bar.aft i{background:var(--sun)}.bar b{font-weight:550;text-align:right}
+.report .glass p{margin-top:20px;font-size:14px}
+
+.slot{border:1px dashed #a87e00;background:#fffbe9;border-radius:var(--r);padding:36px;margin-top:32px}
+
+/* 질문 */
+.faq{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px clamp(32px,6vw,96px)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;position:relative;padding:24px 44px 24px 0;font-size:20px;font-weight:500;line-height:1.45;letter-spacing:-.03em}
+summary::-webkit-details-marker{display:none}
+.faq summary::before,.faq summary::after{content:"";position:absolute;right:6px;top:38px;width:16px;height:1.5px;background:var(--ink)}
+.faq summary::after{transform:rotate(90deg);transition:transform .25s}.faq [open] summary::after{transform:none}
+.faq details p{padding:0 44px 26px 0;color:var(--sub)}.faq details .tbd{margin-bottom:20px}
+
+/* 신청 */
+.apply{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-radius:20px;overflow:hidden;background:var(--pale)}
+.shot{position:relative;min-height:620px;color:#fff;padding:clamp(26px,3.4vw,52px);display:flex;flex-direction:column;justify-content:space-between;isolation:isolate}
+.shot img{position:absolute;inset:0;z-index:-1}.shot::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#1a193ab3,#2421444d 55%,#120d09b3)}
+form{padding:clamp(26px,3.4vw,52px);display:grid;gap:22px;align-content:center}
+form label{font-size:15px;font-weight:550}
+input:not([type=checkbox]),select{display:block;width:100%;height:48px;border:0;border-bottom:1px solid #8d877e;border-radius:0;background:transparent;font:400 17px "Pretendard Variable",Pretendard,sans-serif;color:var(--ink);padding:0}
+input::placeholder{color:#7b756d}
+.agree{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:450!important}.agree input{width:21px;height:21px;margin:0;accent-color:#171614;flex:none}
+.trap{position:absolute;left:-9999px}.terms a{text-decoration:underline;text-underline-offset:3px;color:var(--ink)}.terms{font-size:14px;color:var(--sub);line-height:1.55}.btn:disabled{opacity:.6;cursor:wait}
+#done{font-weight:550}#done:empty{display:none}
+footer{background:#1c1815;color:#b9b0a6;padding:64px max(4vw,20px) 56px;font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 40px;align-items:end}footer .logo{color:#fff;font-size:21px;font-weight:500;line-height:1.1}
+footer .logo svg{width:32px;height:21px}footer .logo+p{margin-top:10px}address{font-style:normal;line-height:1.8}address b{color:#fff;font-weight:550;margin-right:8px}address a{display:inline-block;color:#fff;padding:6px 0;margin-right:22px}address a:hover{color:var(--sun)}
+
+.menu{display:none}.fix{display:none}
+.rev{background:#fff3b8;color:#4d3b00;border:1px solid #d9b84a;border-radius:99px;padding:8px 16px;font-size:14px;cursor:pointer;min-height:40px}
+
+@media(max-width:1000px){
+ header{grid-template-columns:1fr auto}nav,header>.btn{display:none}
+ .menu{display:block;border:0;position:relative;z-index:5}.menu summary{padding:10px 0;font-size:16px;min-height:44px}
+ .menu div{position:absolute;right:0;top:48px;background:#fff;color:var(--ink);border-radius:12px;padding:8px 22px;box-shadow:0 16px 40px #0004}
+ .menu a{display:block;padding:11px 0;white-space:nowrap}
+ .steps{grid-template-columns:1fr;gap:0}.steps li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:14px;padding:22px 0;border-color:var(--line)}.steps h3{margin:0}
+ .who{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -4vw;padding:0 4vw;scroll-padding:4vw;scrollbar-width:none}.who li{flex:0 0 38%;scroll-snap-align:start}
+ .svc,.plat,.price,.report .in,.faq{grid-template-columns:1fr}
+ .bento{grid-auto-rows:auto}.bento>*{grid-column:span 6;min-height:270px}.bento figure{aspect-ratio:1}
+}
+@media(max-width:720px){
+ .hero{height:max(700px,100svh);max-height:900px}.hero>img{object-position:72% 50%}
+ h1{font-size:clamp(30px,9.7vw,60px);text-align:left;margin-top:24px}
+ .foot{flex-direction:column;align-items:stretch;padding-bottom:24px}.post{display:none}.pitch .btn{width:100%}
+ .bento>*{grid-column:1/-1;min-height:220px}.bento figure{aspect-ratio:5/4}
+ .head{display:block}.head p{margin-top:16px}
+ .types{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px;scroll-padding:20px;scrollbar-width:none}.types li{flex:0 0 80%;scroll-snap-align:start}
+ .who{margin:0 -20px;padding:0 20px;scroll-padding:20px}.who li{flex-basis:74%}
+ .base,.grow{grid-template-columns:1fr;gap:34px}.size dl>div{grid-template-columns:5em 1fr}.size dl p{grid-column:2;margin-top:-8px}.plat>div:first-child{grid-template-columns:1fr;gap:20px}.screen{padding:20px 0 20px 14px}.win{overflow-x:auto;border-radius:12px 0 0 12px}.win img{width:820px;max-width:none}table{font-size:14px;letter-spacing:-.03em}th,td{padding-inline:2px}td i{padding:3px 7px;font-size:12.5px}
+ .apply{grid-template-columns:1fr}.shot{min-height:400px}
+ .steps li{grid-template-columns:1fr}
+ .fix{display:block;position:fixed;inset:auto 0 0;z-index:15;padding:10px 20px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--line)}.fix .btn{width:100%}.fix.off{visibility:hidden}
+ footer{padding-bottom:150px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.run span{animation:none}*{transition:none!important}}
+</style>
 </head>
-<body id="top">
-<header>
-  <a class="name" href="#top">청람홀딩스</a>
-  <nav aria-label="주 메뉴"><a href="#marketing">마케팅</a></nav>
-</header>
-
+<body>
 <main>
-<section class="hero">
-  <img src="img/hotel.jpg" alt="해 질 무렵 불이 켜진 도심의 작은 호텔 앞을 사람들이 흐릿한 잔상으로 지나가는 모습" fetchpriority="high">
-  <div class="say">
-    <h1>중국인<br>인플루언서를<br>숙소로<br>보내드립니다</h1>
-    <p>청람홀딩스는 샤오홍슈에서 활동하는 중국인 인플루언서를 호텔, 모텔, 호스텔로 보내는 마케팅 회사입니다.</p>
-    <a class="btn" href="#contact">상담하기</a>
-  </div>
+<section class="hero" id="top">
+<img src="images/hero.jpg" alt="도시 야경이 보이는 객실에서 휴대폰으로 창밖을 찍는 여행객" fetchpriority="high">
+<header>
+<a class="logo" href="#top"><svg viewBox="205 318 298 190" fill="currentColor" aria-hidden="true"><path d="M287 410l40-22v69l-40 4zM338 350l52-28v139h-6l-14-110-4 109h-28zM400 380l25 13v75l-25-5z"/><path d="M208 492c80-34 190-36 292 11-100-32-190-38-292-11z"/></svg>청람홀딩스</a>
+<nav aria-label="주요 메뉴"><a href="#creators">인플루언서</a><a href="#service">선정 과정</a><a href="#process">일정</a><a href="#price">견적</a><a href="#faq">자주 묻는 질문</a></nav>
+<a class="btn" href="#apply">제안받기</a>
+<details class="menu"><summary>메뉴</summary><div><a href="#creators">인플루언서</a><a href="#service">선정 과정</a><a href="#process">일정</a><a href="#price">견적</a><a href="#faq">자주 묻는 질문</a></div></details>
+</header>
+<h1>샤오홍슈 인플루언서가<br>우리 숙소에 묵습니다</h1>
+<div class="foot">
+<div class="post glass"><img src="images/phone.jpg" alt=""><div><b lang="zh">在首尔醒来的早晨</b><span>서울에서 눈뜬 아침</span><small>샤오홍슈 게시물 예시</small></div></div>
+<div class="pitch"><p>직접 묵고, 사진을 찍고, 중국어 후기를 남깁니다. 숙소는 객실만 준비해 주세요.</p><a class="btn w" id="cta" href="#apply">인플루언서 제안받기 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a></div>
+</div>
 </section>
 
-<!-- 마케팅이 필요한 이유 -->
-<section class="why" id="marketing">
-  <div class="lead">
-    <h2>마케팅이 필요한 이유</h2>
-    <p>한국에 오는 중국인은 빠르게 늘고 있고, 이들은 묵을 곳을 샤오홍슈에서 찾습니다.</p>
-  </div>
+<div class="run" aria-hidden="true" id="run"></div>
 
-  <div class="split">
-    <div class="txt">
-      <h3>한국에 가장 많이 오는 손님은 중국인입니다</h3>
-      <p class="big">657만 명</p>
-      <p>2026년 1~11월에 한국을 찾은 중국인입니다. 지난해 같은 기간보다 29.1% 늘었습니다.</p>
-      <p>2027년에는 전체 방한객 증가분의 약 44%를 중국인이 채울 것으로 전망됩니다.</p>
-      <small>한국관광공사 관광통계, 한국문화관광연구원 (2026년 12월)</small>
-    </div>
-    <figure class="field chart">
-      <figcaption>연도별 방한 중국인 (만 명)</figcaption>
-      <ol>
-        <li style="--v:460"><b>460</b><i></i><span>2024</span></li>
-        <li style="--v:548"><b>548</b><i></i><span>2025</span></li>
-        <li class="next" style="--v:709"><b>709</b><i></i><span>2026 예상</span></li>
-        <li class="next" style="--v:874"><b>874</b><i></i><span>2027 전망</span></li>
-      </ol>
-    </figure>
-  </div>
+<section class="band"><div class="in">
+<p class="state">비어 있는 객실 1박이 중국어 투숙 후기 1건이 됩니다. <span>후기는 지역과 숙소를 찾는 샤오홍슈 검색에 남아 다음 여행객에게 보입니다.</span></p>
+<ul class="base">
+<li><b>3,000명+</b><h3>샤오홍슈 인플루언서 위챗 단톡방 보유</h3><p class="sub">인플루언서가 모인 위챗 단톡방에 숙소별 모집글을 바로 올립니다.</p></li>
+<li><b>공식 파트너</b><h3>샤오홍슈 공식 대행사와 협력</h3><p class="sub">플랫폼 정책에 맞춰 인플루언서 캠페인을 운영합니다.</p></li>
+<li><b>직접 운영</b><h3>샤오홍슈 공식 계정</h3><p class="sub">계정을 직접 운영하며 노출 방식과 유행을 확인합니다.</p></li>
+</ul></div></section>
 
-  <div class="split flip">
-    <div class="txt">
-      <h3>중국인 여행객은 샤오홍슈에서 숙소를 찾아봅니다</h3>
-      <p>샤오홍슈(<span lang="zh-CN">小红书</span>)는 인스타그램 접속이 막힌 중국에서 사진과 후기로 여행지를 찾는 앱입니다. 지역 이름으로 호텔 후기를 찾아본 뒤 예약 사이트로 넘어갑니다.</p>
-      <dl class="facts">
-        <div><dt>4억 명 이상</dt><dd>월간 이용자 (2026년 5월)</dd></div>
-        <div><dt>약 70%</dt><dd>이용자 중 여성 비율</dd></div>
-        <div><dt>약 8억 회</dt><dd>하루 검색 횟수</dd></div>
-        <div><dt>93.2%</dt><dd>한국 여행 정보를 얻는 곳으로 샤오홍슈를 꼽은 중국인 개별 여행객</dd></div>
-      </dl>
-      <small>샤오홍슈 발표(Daxue Consulting 정리), 한국관광공사 베이징지사 (2024년 9월)</small>
-    </div>
-    <div class="field">
-      <div class="phone" role="img" aria-label="샤오홍슈에서 서울 호텔을 검색했을 때 중국어 숙박 후기가 나오는 예시 화면">
-        <div class="screen" aria-hidden="true" lang="zh-CN">
-          <div class="search"><span>首尔酒店</span><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg></div>
-          <div class="tabs"><b>全部</b><span>笔记</span><span>地点</span><span>用户</span></div>
-          <div class="cols">
-            <div>
-              <div class="post"><img src="img/suitcase.jpg" loading="lazy" alt="" style="aspect-ratio:3/4"><b>首尔酒店｜去明洞很方便</b></div>
-              <div class="post"><img src="img/motel.jpg" loading="lazy" alt="" style="aspect-ratio:1/1"><b>首尔高性价比住宿</b></div>
-              <div class="post"><img src="img/hanbok.jpg" loading="lazy" alt="" style="aspect-ratio:4/5"><b>首尔三天两夜行程</b></div>
-            </div>
-            <div>
-              <div class="post"><img src="img/window.jpg" loading="lazy" alt="" style="aspect-ratio:1/1"><b>躺在床上就能看南山塔</b></div>
-              <div class="post"><img src="img/hostel.jpg" loading="lazy" alt="" style="aspect-ratio:3/4"><b>一个人住首尔青旅</b></div>
-              <div class="post"><img src="img/room.jpg" loading="lazy" alt="" style="aspect-ratio:4/5"><b>首尔酒店入住测评</b></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <p class="cap">‘서울 호텔’ 검색 예시 화면</p>
-    </div>
-  </div>
-</section>
+<section class="band" id="creators" style="padding-top:0"><div class="in">
+<div class="head"><h2>우리 숙소에 맞는<br>인플루언서를 고릅니다</h2><p class="sub">팔로워 1천 명대부터 10만 명 이상까지, 숙소의 분위기와 보여줄 장면에 맞춰 분야를 섞습니다.</p></div>
+<ul class="who">
+<li><figure><img src="images/c-travel.jpg" alt="호텔 객실을 촬영하는 여행 크리에이터" loading="lazy"><figcaption><h3>여행·호캉스</h3><p>객실 투어, 전망, 부대시설</p></figcaption></figure></li>
+<li><figure><img src="images/c-couple.jpg" alt="객실에서 음식을 나눠 먹으며 웃는 커플" loading="lazy"><figcaption><h3>커플·데이트</h3><p>테마룸, 분위기, 데이트 코스</p></figcaption></figure></li>
+<li><figure><img src="images/c-beauty.jpg" alt="창가 거울 앞에서 촬영하는 크리에이터" loading="lazy"><figcaption><h3>뷰티·라이프스타일</h3><p>감성 사진, 일상 영상</p></figcaption></figure></li>
+<li><figure><img src="images/c-food.jpg" alt="식당에서 음식을 촬영하는 크리에이터" loading="lazy"><figcaption><h3>맛집·카페</h3><p>숙소 주변 동선과 함께 소개</p></figcaption></figure></li>
+<li><figure><img src="images/c-local.jpg" alt="대학가를 걷는 유학생" loading="lazy"><figcaption><h3>한국 거주 중국인</h3><p>유학생과 직장인의 생활형 후기</p></figcaption></figure></li>
+</ul>
+<p class="sub note">분야를 설명하기 위해 만든 이미지이며 실제 인플루언서가 아닙니다.</p>
 
-<!-- 인플루언서 네트워크 -->
-<section class="net">
-  <img src="img/filming.jpg" loading="lazy" alt="호텔 객실에서 휴대전화로 방을 촬영하는 여행객의 뒷모습">
-  <div class="txt">
-    <h2>샤오홍슈 인플루언서가 모인 단톡방이 있습니다</h2>
-    <p class="big">4,000명+</p>
-    <p>청람홀딩스의 위챗 단톡방에서 활동하는 인플루언서 수입니다. 방문할 숙소를 공지하면 인플루언서가 직접 체험단을 신청합니다. 따로 섭외하러 다니지 않고, 지원자 중에서 숙소에 맞는 계정을 고릅니다.</p>
-    <p class="rule">선정 기준은 <b>팔로워 3,000명 이상</b>이며, 정량·정성 지표를 모두 검토합니다.</p>
-  </div>
-</section>
+</div></section>
 
-<!-- 진행 순서 -->
-<section class="steps">
-  <h2>진행 순서</h2>
-  <ol>
-    <li><h3>숙소 조건 정하기</h3><p>방문 기간과 제공할 객실, 알리고 싶은 점을 함께 정합니다.</p></li>
-    <li><h3>체험단 공지</h3><p>위챗 단톡방에 중국어로 숙소를 소개하고 신청을 받습니다.</p></li>
-    <li><h3>인플루언서 선정</h3><p>팔로워 수와 게시물 반응, 숙소와의 어울림을 보고 고릅니다.</p></li>
-    <li><h3>숙박과 촬영</h3><p>일정을 조율해 인플루언서가 숙소에 묵으며 촬영합니다.</p></li>
-    <li><h3>후기 게시와 보고</h3><p>샤오홍슈에 숙박 후기가 올라가면 결과를 정리해 전달합니다.</p></li>
-  </ol>
-</section>
+<section class="band warm"><div class="in">
+<h2>숙소 혼자 하기 어려운 일,<br>청람이 맡습니다</h2>
+<div class="bento">
+<div class="card c5"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><div><h3>누구에게 어떻게<br>연락할지 모를 때</h3><p style="margin-top:10px">인플루언서 위챗 단톡방에서 모집하고, 중국어 섭외와 안내문 작성까지 진행합니다.</p></div></div>
+<figure class="c3"><img src="images/street.jpg" alt="저녁 골목에서 여행 가방을 끌며 뒤돌아 웃는 여행객" loading="lazy"></figure>
+<div class="card c4"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><div><h3>진짜 계정인지<br>가려내기 어려울 때</h3><p style="margin-top:10px">팔로워와 참여 반응, 콘텐츠를 두 차례 심사합니다.</p></div></div>
+<figure class="c4"><img src="images/guest.jpg" alt="창가에서 차를 마시는 투숙객" loading="lazy" style="object-position:50% 28%"></figure>
+<div class="card c5"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg></span><div><h3>예약과 게시 확인이<br>현장 일을 늘릴 때</h3><p style="margin-top:10px">방문 일정부터 실제 게시 여부까지 자체 플랫폼에서 관리합니다.</p></div></div>
+<figure class="c3"><img src="images/phone.jpg" alt="객실의 아침 식사를 휴대폰으로 찍는 손" loading="lazy"></figure>
+</div></div></section>
 
-<!-- 주요 고객 -->
-<section class="clients">
-  <h2>호텔, 모텔, 호스텔<br>운영사를 위한 마케팅입니다</h2>
-  <ul>
-    <li><img src="img/room.jpg" loading="lazy" alt="창밖으로 도심이 보이는 호텔 객실"><h3>호텔</h3></li>
-    <li><img src="img/motel.jpg" loading="lazy" alt="간접 조명이 켜진 깔끔한 모텔 객실"><h3>모텔</h3></li>
-    <li><img src="img/hostel.jpg" loading="lazy" alt="나무 이층 침대가 놓인 밝은 호스텔 도미토리"><h3>호스텔</h3></li>
-  </ul>
-</section>
+<section class="band"><div class="in">
+<div class="head"><h2>호텔과 모텔은<br>맞는 인플루언서가 다릅니다</h2><p class="sub">숙소 위치, 팔로워가 사는 곳, 콘텐츠 분위기, 최근 반응을 함께 보고 고릅니다.</p></div>
+<ul class="types">
+<li><figure><img src="images/hotel.jpg" alt="아침 햇살이 드는 호텔 객실" loading="lazy"><figcaption class="glass">여행·호캉스 · 출장 여행자</figcaption></figure><h3>호텔</h3><p class="sub">객실 전망, 조식, 부대시설, 관광지까지의 이동을 보여줍니다.</p></li>
+<li><figure><img src="images/hostel.jpg" alt="호스텔 공용 공간에서 웃는 두 여행객" loading="lazy"><figcaption class="glass">나홀로 · 친구 여행자</figcaption></figure><h3>호스텔</h3><p class="sub">공용 공간의 분위기와 혼자 묵어도 편한 점을 보여줍니다.</p></li>
+<li><figure><img src="images/motel.jpg" alt="욕조가 놓인 넓은 욕실" loading="lazy"><figcaption class="glass">커플·데이트 · 가성비 여행자</figcaption></figure><h3>모텔</h3><p class="sub">인테리어, 욕실, 가격 대비 만족, 주변 명소를 보여줍니다.</p></li>
+</ul>
 
-<!-- 문의하기 -->
-<section class="contact" id="contact">
-  <div class="field">
-    <h2>문의하기</h2>
-    <p>운영하시는 숙소와 궁금한 점을 남겨 주세요. 확인 후 남겨 주신 번호로 연락드립니다.</p>
-  </div>
-  <div class="panel">
-    <div id="consult-direct">
-      <p>아래 이메일로 문의해 주세요.</p>
-      <p><a href="mailto:narasysj@gmail.com">narasysj@gmail.com</a></p>
-    </div>
-    <!-- data-endpoint: 구글 Apps Script 웹 앱 주소 (README의 "상담 신청 연결" 참고) -->
-    <form id="consult-form" data-endpoint="" hidden>
-      <div class="two">
-        <label>이름<input name="name" autocomplete="name" maxlength="40" required></label>
-        <label>연락처<input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="010-0000-0000" required></label>
-      </div>
-      <label>숙소명 <small>선택</small><input name="shop" autocomplete="organization" maxlength="60"></label>
-      <fieldset>
-        <legend>숙소 유형 <small>선택</small></legend>
-        <label class="pick"><input type="checkbox" name="service" value="호텔"><span>호텔</span></label>
-        <label class="pick"><input type="checkbox" name="service" value="모텔"><span>모텔</span></label>
-        <label class="pick"><input type="checkbox" name="service" value="호스텔"><span>호스텔</span></label>
-        <label class="pick"><input type="checkbox" name="service" value="기타"><span>기타</span></label>
-      </fieldset>
-      <label>문의 내용 <small>선택</small><textarea name="message" rows="4" maxlength="2000"></textarea></label>
-      <label class="trap" aria-hidden="true">웹사이트<input name="website" tabindex="-1" autocomplete="off"></label>
-      <div class="agree">
-        <label><input type="checkbox" name="agree" value="Y" required><span>개인정보 수집·이용에 동의합니다 (필수)</span></label>
-        <details>
-          <summary>자세히 보기</summary>
-          <dl>
-            <dt>수집 항목</dt><dd>이름, 연락처, 숙소명, 숙소 유형, 문의 내용</dd>
-            <dt>이용 목적</dt><dd>상담 신청 확인과 연락</dd>
-            <dt>보관 기간</dt><dd>신청일로부터 1년이 지나면 삭제</dd>
-            <dt>보관 방법</dt><dd>Google이 제공하는 스프레드시트에 저장</dd>
-          </dl>
-          <p>동의하지 않으셔도 되지만, 이 경우 온라인 상담 신청은 이용하실 수 없습니다.</p>
-        </details>
-      </div>
-      <button class="btn" type="submit">상담 신청하기</button>
-      <p id="form-status" role="status"></p>
-    </form>
-  </div>
-</section>
+</div></section>
+
+<section class="band warm" id="service"><div class="in">
+<h2>꼼꼼히 심사한<br>인플루언서만 방문합니다</h2>
+<div class="svc">
+<div class="stage" id="stage"><img src="images/c-local.jpg" alt=""><img src="images/c-food.jpg" alt=""><img src="images/c-beauty.jpg" alt=""><img src="images/c-travel.jpg" alt=""><img src="images/phone.jpg" alt=""><div class="glass" aria-live="polite"><h3><span id="gt"></span><small>예시</small></h3><ul id="gl"></ul></div></div>
+<ul class="pick" id="pick"></ul>
+</div>
+
+</div></section>
+
+<section class="band"><div class="in plat">
+<div><h2>방문 현황을<br>한 화면에서 확인합니다</h2>
+<p class="sub" style="margin:22px 0 30px">청람의 자체 플랫폼에서 숙소별 체험단을 관리합니다. 지점이 여러 곳이어도 따로 정리할 필요가 없습니다.</p>
+<ul class="ticks"><li><b>체험단</b> 숙소별 모집 인원, 방문 일정, 배정 객실</li><li><b>인플루언서</b> 계정 정보, 게시물 링크, 게시물별 지표</li><li><b>방문 기록</b> 체크인 확인, 현장 사진, 특이사항</li></ul></div>
+<div class="screen"><img src="images/hotel.jpg" alt="" loading="lazy"><div class="win" tabindex="0" role="group" aria-label="관리 화면"><img src="images/platform.png" width="1201" height="914" loading="lazy" alt="캠페인 관리 플랫폼 대시보드. 진행 캠페인, 확정 인원, 진행 상태, 광고주별 선정 명단과 일정을 보여주는 화면"></div></div>
+</div></section>
+
+<section class="band warm" id="process"><div class="in">
+<h2>방문부터 보고까지<br>정해진 일정으로 진행합니다</h2>
+<ol class="steps" id="steps"></ol>
+
+</div></section>
+
+<section class="band report"><img src="images/lobby.jpg" alt="" loading="lazy"><div class="in">
+<div><h2>조회수에서 끝내지 않고<br>예약까지 살펴봅니다</h2>
+<p>매주 방문과 게시 현황을, 종료 후에는 게시물별 조회·좋아요·저장·댓글과 개선점을 보고합니다. 예약 자료를 공유해 주시면 진행 전후의 예약도 비교합니다.</p>
+</div>
+<div class="glass"><dl class="nums"><div><dt>조회</dt><dd>18,400</dd></div><div><dt>저장</dt><dd>620</dd></div><div><dt>댓글</dt><dd>85</dd></div></dl>
+<div class="cmp"><h3>중국인 예약</h3><div class="bar"><span>진행 전</span><div><i style="width:56%"></i></div><b>14건</b></div><div class="bar aft"><span>진행 후</span><div><i style="width:84%"></i></div><b>21건</b></div></div>
+<div class="cmp"><h3>객실 점유율</h3><div class="bar"><span>진행 전</span><div><i style="width:61%"></i></div><b>61%</b></div><div class="bar aft"><span>진행 후</span><div><i style="width:66%"></i></div><b>66%</b></div></div>
+<p>보고서 양식 예시입니다. 모든 숫자는 가상이며 실제 성과가 아닙니다.</p></div>
+</div></section>
+
+<section class="band" id="price"><div class="in">
+<div class="head"><h2>숙소 규모에 맞춰<br>견적을 드립니다</h2></div>
+<div class="price">
+<div class="quote"><div><h3>견적에 포함되는 일</h3>
+<ul><li>인플루언서 모집과 선정</li><li>방문 일정 조율</li><li>게시물 검수</li><li>플랫폼 관리</li><li>결과 보고</li></ul>
+<p>객실은 숙소에서 제공합니다.</p></div><a class="btn" href="#apply">상담 후 견적받기</a></div>
+<div class="size"><h3>객실 수에 따라 이렇게 시작해 보세요</h3>
+<dl><div><dt>30실 이하</dt><dd>15팀</dd><p>빈 평일 위주로 배정</p></div><div><dt>30~80실</dt><dd>30팀</dd><p>방문일을 나눠 순차 진행</p></div><div><dt>80실 이상</dt><dd>40팀</dd><p>객실 유형별로 나눠 배정</p></div><div><dt>여러 지점</dt><dd>지점당 10팀</dd><p>지점별 반응을 비교</p></div></dl><p class="ask">객실 수와 지점 수, 원하는 분야를 알려주시면 알맞은 인원과 일정, 비용을 함께 제안합니다.</p></div>
+</div>
+<ol class="grow"><li><h3>대표 지점부터</h3><p class="sub">먼저 작게 진행하고 지점과 객실 유형별 반응을 비교합니다.</p></li><li><h3>반응 좋은 곳부터 확대</h3><p class="sub">월 단위로 운영하고 우수 인플루언서를 다시 초대합니다.</p></li><li><h3>연휴에 맞춰 집중</h3><p class="sub">춘절, 노동절, 국경절을 앞두고 후기를 준비합니다.</p></li></ol>
+</div></section>
+
+<section class="band warm" id="faq"><div class="in faq">
+<h2>자주 묻는 질문</h2>
+<div>
+<details open><summary>비용은 어떻게 정해지나요?</summary><p>방문 인원, 지점 수, 진행 기간에 따라 달라집니다. 숙소 정보를 확인하고 상담한 뒤 견적을 드립니다.</p></details>
+<details><summary>1건은 무엇을 뜻하나요?</summary><p>인플루언서 한 팀이 숙소에 묵고 샤오홍슈에 후기 1건을 올리는 것을 기준으로 합니다.</p></details>
+<details><summary>숙소는 무엇을 준비하나요?</summary><p>인플루언서가 묵을 객실과 숙소 안내 자료를 준비해 주세요. 방문 요일은 빈 객실이 많은 날로 맞출 수 있습니다.</p></details>
+<details><summary>사진과 후기를 숙소에서도 쓸 수 있나요?</summary><p>예약 사이트의 상세페이지나 숙소 채널에 활용할 수 있습니다. 사용 범위는 인플루언서와 미리 협의합니다.</p></details>
+<details><summary>모텔도 할 수 있나요?</summary><p>영업 신고 유형과 객실 상태, 예약 방법을 먼저 확인한 뒤 진행 가능 여부를 알려드립니다.</p></details>
+<details><summary>안 좋은 후기가 올라오면 어떻게 하나요?</summary><p>진행 전에 객실과 안내 정보를 함께 점검합니다. 사실과 다른 내용은 정정을 요청하지만, 솔직한 평가를 바꾸게 하거나 가짜 후기를 만들지는 않습니다.</p></details>
+</div></div></section>
+
+<section class="band" id="apply"><div class="in apply">
+<div class="shot"><img src="images/hero.jpg" alt="" loading="lazy" style="object-position:27% 50%"><h2>우리 숙소에 맞는 인플루언서를 제안받으세요</h2><div><p>숙소 정보를 남겨주시면 노출 현황을 살펴보고 진행 방향을 안내해 드립니다.</p></div></div>
+<!-- data-endpoint: 구글 시트 웹 앱 URL(https://script.google.com/macros/s/.../exec) -->
+<form id="form" data-endpoint="">
+<div class="trap" aria-hidden="true"><label for="website">비워 두세요<input id="website" name="website" tabindex="-1" autocomplete="off"></label></div>
+<label for="kind">숙소 유형<select id="kind" name="kind" required><option value="">선택해 주세요</option><option>호텔</option><option>호스텔</option><option>모텔</option><option>기타 숙박</option><option>숙박 외 업종</option></select></label>
+<label for="place">숙소 이름과 지역<input id="place" name="place" maxlength="200" required placeholder="예: ○○호텔, 서울 중구"></label>
+<label for="rooms">객실 수<select id="rooms" name="rooms"><option value="">선택 사항</option><option>30실 이하</option><option>30~80실</option><option>80실 이상</option><option>여러 지점</option></select></label>
+<label for="who">담당자 이름<input id="who" name="who" maxlength="50" required autocomplete="name"></label>
+<label for="tel">전화번호 또는 이메일<input id="tel" name="contact" maxlength="100" required></label>
+<div><label class="agree" for="ok"><input type="checkbox" id="ok" name="agree" value="yes" required>개인정보 수집·이용에 동의합니다</label><p class="terms">수집 항목: 숙소 정보, 담당자 이름, 연락처. 이용 목적: 상담과 제안. 동의하지 않을 수 있으며, 이 경우 전화나 이메일로 문의해 주세요. 보유 기간: 접수일부터 1년. <a href="privacy.html" target="_blank" rel="noopener">개인정보처리방침 보기</a></p></div>
+<button class="btn" id="send">인플루언서 제안받기</button>
+<p id="done" role="status"></p>
+</form></div></section>
 </main>
 
-<footer>
-  <div><p class="name">주식회사 청람홀딩스</p><p>대표이사 박소연</p></div>
-  <address>
-    <a href="tel:010-3131-5254">010-3131-5254</a>
-    <a href="mailto:narasysj@gmail.com">narasysj@gmail.com</a>
-    <a href="https://cheongramholdings.com">cheongramholdings.com</a>
-    <span>경기도 용인시 기흥구 보정로 30, B1층 103-1호</span>
-  </address>
-</footer>
-<script src="main.js"></script>
+<footer><div class="in"><div><span class="logo"><svg viewBox="205 318 298 190" fill="currentColor" aria-hidden="true"><path d="M287 410l40-22v69l-40 4zM338 350l52-28v139h-6l-14-110-4 109h-28zM400 380l25 13v75l-25-5z"/><path d="M208 492c80-34 190-36 292 11-100-32-190-38-292-11z"/></svg>청람홀딩스</span><p>호텔·호스텔·모텔 운영사를 위한 샤오홍슈 인플루언서 마케팅</p></div>
+<address><p><b>주식회사 청람홀딩스</b> 대표이사 박소연</p><p>경기도 용인시 기흥구 보정로 30, B1층 103-1호</p><p><a href="tel:010-3131-5254">010-3131-5254</a><a href="mailto:narasysj@gmail.com">narasysj@gmail.com</a></p><p>사업자등록번호 587-86-03565</p><p><a href="privacy.html"><b>개인정보처리방침</b></a></p></address>
+</div></footer>
+<div class="fix"><a class="btn" href="#apply">인플루언서 제안받기</a></div>
+
+<script>
+{
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+const areas=['여행·호캉스','커플·데이트','뷰티·라이프스타일','맛집·카페','한국 거주 중국인'].map(a=>`<i>${a}</i>`).join('');
+$('#run').innerHTML=`<span>${areas}</span>`.repeat(3);
+const svc=[
+['모집','3,000명이 넘는 샤오홍슈 인플루언서가 있는 위챗 단톡방에 모집글을 올립니다.','모집 공지',['숙소 위치와 객실 유형','방문할 수 있는 요일','꼭 담을 장면']],
+['계정 활성도 심사','팔로워가 실제 이용자인지, 최근에도 꾸준히 반응을 얻는지 봅니다.','계정 활성도 심사',['팔로워 진성도','최근 게시 빈도','좋아요·저장·댓글 참여율']],
+['콘텐츠 심사','사진과 글이 우리 숙소의 분위기와 맞는지 봅니다.','콘텐츠 심사',['사진 품질과 분위기','숙소 후기 경험','우리 숙소와의 적합성']],
+['인플루언서 선정','최종 명단과 방문일정을 확정하고 숙소에 알려드립니다.','최종 명단',['계정 정보와 주요 게시물','팔로워 거주 지역','확정된 방문일']],
+['게시 검수','약속한 내용이 게시됐는지 확인하고, 빠진 정보는 수정을 요청합니다.','게시 검수',['위치 태그와 필수 해시태그','숙소 정보와 사진','협찬 사실 표시']]];
+$('#pick').innerHTML=svc.map(([t,d])=>`<li><button type="button">${t}</button><p>${d}</p></li>`).join('');
+const show=i=>{all('#pick li').forEach((e,n)=>{e.classList.toggle('on',n===i);e.firstChild.setAttribute('aria-expanded',n===i)});all('#stage>img').forEach((e,n)=>e.classList.toggle('on',n===i));$('#gt').textContent=svc[i][2];$('#gl').innerHTML=svc[i][3].map(x=>`<li>${x}</li>`).join('')};
+all('#pick button').forEach((b,i)=>b.onclick=()=>show(i));show(3);
+$('#steps').innerHTML=[['1주차','시작 준비','숙소, 객실, 일정을 정하고 촬영 안내문을 씁니다.'],['1~2주차','모집·선정','심사를 거쳐 최종 명단과 방문일정을 확정합니다.'],['2주차부터, 팀 수에 맞춰 조정','순차 방문','같은 사진이 몰리지 않게 주마다 나눠 방문합니다.'],['방문 후 7일 안','게시·검수','게시 여부와 빠진 정보를 확인합니다.'],['종료 후 2주 안','종합 보고','전체 결과와 다음 제안을 정리합니다.']].map(([w,t,d])=>`<li><h3>${t}</h3><div><b>${w}</b><p class="sub">${d}</p></div></li>`).join('');
+all('.menu a').forEach(a=>a.addEventListener('click',()=>$('.menu').open=false));
+const seen=new Set(),io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));$('.fix').classList.toggle('off',seen.size>0)});
+[$('#cta'),$('#form')].forEach(e=>io.observe(e));
+// 신청 내용을 구글 시트로 전송
+$('#form').onsubmit=async e=>{
+  e.preventDefault();
+  const f=e.target,url=f.dataset.endpoint,done=$('#done'),btn=$('#send'),say=t=>done.textContent=t;
+  if(btn.disabled)return;
+  if(!url)return say('온라인 신청을 준비하고 있어 내용이 전송되지 않았습니다. 페이지 아래쪽의 연락처로 문의해 주세요.');
+  btn.disabled=true;say('신청을 보내고 있습니다.');
+  try{
+    const res=await fetch(url,{method:'POST',body:new URLSearchParams(new FormData(f)),signal:AbortSignal.timeout(20000)});
+    if(!(await res.json()).ok)throw new Error('not saved');
+    f.reset();say('신청이 접수됐습니다. 숙소를 살펴본 뒤 연락드리겠습니다.');
+  }catch{say('접수됐는지 확인하지 못했습니다. 페이지 아래쪽의 연락처로 문의해 주세요.')}
+  finally{btn.disabled=false}
+};
+}
+</script>
 </body>
 </html>
