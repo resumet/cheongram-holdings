@@ -2,7 +2,7 @@
 
 호텔·호스텔·모텔 운영사를 위한 샤오홍슈 인플루언서 마케팅 홈페이지입니다. 빌드 과정이 없는 정적 페이지이며, `main` 브랜치에 올리면 GitHub Pages에 자동으로 반영됩니다.
 
-주소: https://resumet.github.io/cheongram-holdings/
+주소: https://cheongramholdings.com/
 
 - `index.html`: 메인 페이지
 - `privacy.html`: 개인정보처리방침
