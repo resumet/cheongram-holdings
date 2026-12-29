@@ -362,7 +362,12 @@ $('#form').onsubmit=async e=>{
   e.preventDefault();
   const f=e.target,url=f.dataset.endpoint,done=$('#done'),btn=$('#send'),say=t=>done.textContent=t;
   if(btn.disabled)return;
-  if(!url)return say('온라인 신청을 준비하고 있어 내용이 전송되지 않았습니다. 페이지 아래쪽의 연락처로 문의해 주세요.');
+  if(!url){
+    // 구글 시트를 연결하기 전에는 신청 내용을 채운 메일 창을 엽니다.
+    const d=new FormData(f),body=[['숙소 유형','kind'],['숙소 이름과 지역','place'],['객실 수','rooms'],['담당자 이름','who'],['연락처','contact']].map(([t,k])=>`${t}: ${d.get(k)||'-'}`).join('\r\n');
+    const a=document.createElement('a');a.href='mailto:narasysj@gmail.com?subject='+encodeURIComponent('인플루언서 제안 신청')+'&body='+encodeURIComponent(body);a.click();
+    return say('열린 메일 창에서 보내기를 누르면 신청이 완료됩니다.');
+  }
   btn.disabled=true;say('신청을 보내고 있습니다.');
   try{
     const res=await fetch(url,{method:'POST',body:new URLSearchParams(new FormData(f)),signal:AbortSignal.timeout(20000)});
